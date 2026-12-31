@@ -1,4 +1,4 @@
-﻿const BASE = '/api';
+﻿const BASE = (import.meta.env.VITE_API_URL || '/api').replace(/\/$/, '');
 export const AUTH_TOKEN_KEY = 'cafepos_admin_token';
 
 export function getAuthToken() {
